@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title id="page-title">Terabox Player</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="video-box">
+      <video id="player" controls playsinline autoplay preload="metadata">
+        <source id="video-source" src="" type="video/mp4">
+        Your browser does not support video playback.
+      </video>
+    </div>
+
+    <div class="meta">
+      <h2 id="file-name">📁 Loading...</h2>
+      <p class="sub">
+        <span id="file-size">💾 ...</span>
+        <span class="dot">•</span>
+        <span id="file-quality">🎞️ ...</span>
+      </p>
+    </div>
+
+    <div class="actions">
+      <a class="btn primary" id="download-btn" href="#" download>⬇️ Download</a>
+      <button class="btn" id="share-btn">📤 Share</button>
+    </div>
+
+    <p class="note">⚠️ Link valid for 1 hour</p>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
